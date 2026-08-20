@@ -1,0 +1,13 @@
+body {
+  background-color: #f5f7fb;
+  color: var(--text-color);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  transition: var(--transition);
+}

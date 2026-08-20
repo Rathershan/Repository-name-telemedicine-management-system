@@ -1,0 +1,9 @@
+:root {
+  --primary-color: #0d6efd;
+  --secondary-color: #20c997;
+  --dark-color: #1f2937;
+  --light-color: #f8f9fa;
+  --text-color: #374151;
+  --border-radius: 12px;
+  --transition: all 0.3s ease;
+}
